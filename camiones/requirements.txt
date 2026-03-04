@@ -1,0 +1,4 @@
+# requirements.txt
+# No external dependencies required.
+# The project uses only the Python standard library:
+#   - tkinter  (included in Python 3.x)
